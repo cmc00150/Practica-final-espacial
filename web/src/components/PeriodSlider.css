@@ -1,0 +1,129 @@
+.period-current {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.period-current strong {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.play-button {
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  border: 0;
+  background: var(--c-accent);
+  color: var(--c-accent-ink);
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  transition: background var(--transition), transform var(--transition);
+}
+
+.play-button:hover {
+  background: var(--c-accent-strong);
+}
+
+.play-button:active {
+  transform: scale(0.95);
+}
+
+.period-range {
+  width: 100%;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--c-accent) var(--progress), var(--c-line) var(--progress));
+  margin: 0.4rem 0 0.2rem;
+}
+
+.period-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--c-ink);
+  border: 3px solid var(--c-accent);
+  cursor: grab;
+}
+
+.period-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--c-ink);
+  border: 3px solid var(--c-accent);
+  cursor: grab;
+}
+
+.period-ticks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  font-size: 0.66rem;
+  color: var(--c-ink-muted);
+  text-align: center;
+  line-height: 1.15;
+}
+
+.period-ticks li {
+  cursor: pointer;
+  padding: 0.2rem 0;
+}
+
+.period-ticks li:first-child {
+  text-align: left;
+}
+
+.period-ticks li:last-child {
+  text-align: right;
+}
+
+.period-ticks li.is-active {
+  color: var(--c-accent-strong);
+  font-weight: 700;
+}
+
+.epoch-filter {
+  border: 0;
+  padding: 0;
+  margin: 0.9rem 0 0;
+}
+
+.epoch-filter legend {
+  font-size: var(--fs-xs);
+  color: var(--c-ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0;
+  margin-bottom: 0.4rem;
+}
+
+.epoch-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  border: 1px solid var(--c-line);
+  background: var(--c-panel-raised);
+  color: var(--c-ink-soft);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: var(--fs-sm);
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.chip.is-active {
+  background: var(--c-accent);
+  border-color: var(--c-accent);
+  color: var(--c-accent-ink);
+}

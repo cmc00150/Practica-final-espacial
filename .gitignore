@@ -1,0 +1,22 @@
+# The repository holds only the layers (capas_finales/) and the web viewer (web/).
+/*
+!/.gitignore
+!/README.md
+!/capas_finales/
+!/web/
+
+# Large layers are committed zipped (<name>.zip next to each file); the originals stay local.
+/capas_finales/capas_web.gpkg
+/capas_finales/mapa_idoneidad.gpkg
+/capas_finales/modelo/datasets.gpkg
+/capas_finales/modelo/puntos.gpkg
+/capas_finales/modelo/weka/altomedieval.model
+/capas_finales/modelo/weka/hierro.model
+/capas_finales/modelo/weka/malla.arff
+/capas_finales/modelo/weka/medieval_cristiano.model
+/capas_finales/modelo/weka/moderno.model
+/capas_finales/modelo/weka/neolitico_calcolitico.model
+/capas_finales/modelo/weka/romano.model
+
+# Too big for git even compressed (1.7 GB): published as a GitHub Release asset.
+/capas_finales/modelo/rasters.gpkg

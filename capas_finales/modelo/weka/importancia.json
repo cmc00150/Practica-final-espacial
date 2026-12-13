@@ -1,0 +1,90 @@
+{
+ "paleolitico": {
+  "hidro_distance": 0.26,
+  "calz_distance": 0.25,
+  "o_norte_sur": 0.24,
+  "pec_distance": 0.23,
+  "pendiente": 0.22,
+  "altura": 0.22,
+  "o_este_oeste": 0.22,
+  "tpi": 0.2,
+  "tri": 0.19
+ },
+ "neolitico_calcolitico": {
+  "o_norte_sur": 0.23,
+  "pendiente": 0.22,
+  "altura": 0.21,
+  "o_este_oeste": 0.2,
+  "tpi": 0.19,
+  "tri": 0.18,
+  "hidro_distance": 0.16,
+  "calz_distance": 0.16,
+  "pec_distance": 0.14
+ },
+ "bronce": {
+  "o_norte_sur": 0.22,
+  "pendiente": 0.22,
+  "hidro_distance": 0.21,
+  "altura": 0.21,
+  "o_este_oeste": 0.2,
+  "calz_distance": 0.2,
+  "tpi": 0.19,
+  "pec_distance": 0.18,
+  "tri": 0.18
+ },
+ "hierro": {
+  "pendiente": 0.23,
+  "o_norte_sur": 0.23,
+  "o_este_oeste": 0.22,
+  "altura": 0.22,
+  "hidro_distance": 0.2,
+  "tpi": 0.2,
+  "calz_distance": 0.2,
+  "tri": 0.19,
+  "pec_distance": 0.18
+ },
+ "romano": {
+  "pendiente": 0.21,
+  "hidro_distance": 0.21,
+  "o_norte_sur": 0.2,
+  "calz_distance": 0.2,
+  "altura": 0.2,
+  "o_este_oeste": 0.19,
+  "tpi": 0.18,
+  "pec_distance": 0.17,
+  "tri": 0.17
+ },
+ "altomedieval": {
+  "pendiente": 0.21,
+  "hidro_distance": 0.2,
+  "o_norte_sur": 0.2,
+  "altura": 0.2,
+  "o_este_oeste": 0.19,
+  "calz_distance": 0.19,
+  "tpi": 0.19,
+  "tri": 0.18,
+  "pec_distance": 0.17
+ },
+ "medieval_cristiano": {
+  "o_norte_sur": 0.21,
+  "pendiente": 0.2,
+  "o_este_oeste": 0.2,
+  "hidro_distance": 0.19,
+  "altura": 0.19,
+  "calz_distance": 0.18,
+  "tpi": 0.18,
+  "tri": 0.17,
+  "pec_distance": 0.16
+ },
+ "moderno": {
+  "o_norte_sur": 0.21,
+  "pendiente": 0.2,
+  "o_este_oeste": 0.2,
+  "altura": 0.2,
+  "hidro_distance": 0.19,
+  "calz_distance": 0.19,
+  "tpi": 0.18,
+  "tri": 0.17,
+  "pec_distance": 0.17
+ }
+}

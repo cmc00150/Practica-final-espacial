@@ -1,0 +1,26 @@
+.suitability-body {
+  transition: opacity var(--transition);
+}
+
+.suitability-body.is-disabled {
+  opacity: 0.45;
+}
+
+.range-row {
+  display: grid;
+  grid-template-columns: auto 1fr 3rem;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: var(--fs-sm);
+  margin: 0.5rem 0;
+}
+
+.range-row output {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-ink-soft);
+}
+
+.suitability-intro {
+  margin: -0.4rem 0 0.6rem;
+}

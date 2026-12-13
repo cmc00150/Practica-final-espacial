@@ -1,0 +1,54 @@
+
+Options: -I 100 -depth 15 -num-slots 4 -S 1 -attribute-importance 
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -depth 15 -do-not-check-capabilities
+
+Attribute importance based on average impurity decrease (and number of nodes using that attribute)
+
+      0.21 ( 19981)  pendiente
+      0.2  ( 49067)  hidro_distance
+      0.2  (  8997)  o_norte_sur
+      0.2  ( 40046)  altura
+      0.19 (  8294)  o_este_oeste
+      0.19 ( 48457)  calz_distance
+      0.19 ( 16609)  tpi
+      0.18 ( 13738)  tri
+      0.17 ( 32139)  pec_distance
+
+
+Time taken to build model: 13.45 seconds
+
+Time taken to test model on training data: 7.28 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances        6273.5792          87.7283 %
+Incorrectly Classified Instances       877.5639          12.2717 %
+Kappa statistic                          0.7546
+Mean absolute error                      0.2901
+Root mean squared error                  0.3333
+Relative absolute error                 58.0235 %
+Root relative squared error             66.6677 %
+Total Number of Instances             7151.1431
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,862    0,107    0,889      0,862    0,875      0,755    0,957     0,958     fondo
+                 0,893    0,138    0,866      0,893    0,879      0,755    0,957     0,959     yacimiento
+Weighted Avg.    0,877    0,123    0,878      0,877    0,877      0,755    0,957     0,959     
+
+
+=== Confusion Matrix ===
+
+    a       b      <-- classified as
+ 3081.31  494.26 |       a = fondo
+  383.31 3192.27 |       b = yacimiento
+

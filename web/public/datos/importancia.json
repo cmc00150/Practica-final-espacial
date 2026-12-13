@@ -1,0 +1,136 @@
+{
+ "variables": [
+  "Agua",
+  "Calzada",
+  "Vía pec.",
+  "Altitud",
+  "Pend.",
+  "N-S",
+  "E-O",
+  "TPI",
+  "TRI"
+ ],
+ "metrica": "Disminución media de impureza (Random Forest, Weka)",
+ "periodos": [
+  {
+   "id": "paleolitico",
+   "etiqueta": "Paleolítico",
+   "valores": [
+    0.26,
+    0.25,
+    0.23,
+    0.22,
+    0.22,
+    0.24,
+    0.22,
+    0.2,
+    0.19
+   ]
+  },
+  {
+   "id": "neolitico_calcolitico",
+   "etiqueta": "Neolítico-Calcolítico",
+   "valores": [
+    0.16,
+    0.16,
+    0.14,
+    0.21,
+    0.22,
+    0.23,
+    0.2,
+    0.19,
+    0.18
+   ]
+  },
+  {
+   "id": "bronce",
+   "etiqueta": "Edad del Bronce",
+   "valores": [
+    0.21,
+    0.2,
+    0.18,
+    0.21,
+    0.22,
+    0.22,
+    0.2,
+    0.19,
+    0.18
+   ]
+  },
+  {
+   "id": "hierro",
+   "etiqueta": "Edad del Hierro",
+   "valores": [
+    0.2,
+    0.2,
+    0.18,
+    0.22,
+    0.23,
+    0.23,
+    0.22,
+    0.2,
+    0.19
+   ]
+  },
+  {
+   "id": "romano",
+   "etiqueta": "Romano",
+   "valores": [
+    0.21,
+    0.2,
+    0.17,
+    0.2,
+    0.21,
+    0.2,
+    0.19,
+    0.18,
+    0.17
+   ]
+  },
+  {
+   "id": "altomedieval",
+   "etiqueta": "Altomedieval",
+   "valores": [
+    0.2,
+    0.19,
+    0.17,
+    0.2,
+    0.21,
+    0.2,
+    0.19,
+    0.19,
+    0.18
+   ]
+  },
+  {
+   "id": "medieval_cristiano",
+   "etiqueta": "Medieval cristiano",
+   "valores": [
+    0.19,
+    0.18,
+    0.16,
+    0.19,
+    0.2,
+    0.21,
+    0.2,
+    0.18,
+    0.17
+   ]
+  },
+  {
+   "id": "moderno",
+   "etiqueta": "Moderno",
+   "valores": [
+    0.19,
+    0.19,
+    0.17,
+    0.2,
+    0.2,
+    0.21,
+    0.2,
+    0.18,
+    0.17
+   ]
+  }
+ ]
+}

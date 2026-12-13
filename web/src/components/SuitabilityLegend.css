@@ -1,0 +1,17 @@
+.ramp-legend {
+  margin-top: 0.7rem;
+}
+
+.ramp-legend__bar {
+  height: 12px;
+  border-radius: 3px;
+  border: 1px solid var(--c-line);
+}
+
+.ramp-legend__labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-xs);
+  color: var(--c-ink-muted);
+  margin-top: 0.2rem;
+}

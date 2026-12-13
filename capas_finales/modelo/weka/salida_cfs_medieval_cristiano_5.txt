@@ -1,0 +1,69 @@
+
+Options: -I 100 -depth 15 -num-slots 4 -S 1 
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -depth 15 -do-not-check-capabilities
+
+Time taken to build model: 7.97 seconds
+
+Time taken to test model on training data: 3.42 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances        8988.4074          80.4261 %
+Incorrectly Classified Instances      2187.579           19.5739 %
+Kappa statistic                          0.6086
+Mean absolute error                      0.3425
+Root mean squared error                  0.38  
+Relative absolute error                 68.5095 %
+Root relative squared error             75.9992 %
+Total Number of Instances            11175.9864
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,774    0,165    0,825      0,774    0,799      0,610    0,910     0,913     fondo
+                 0,835    0,226    0,786      0,835    0,810      0,610    0,910     0,916     yacimiento
+Weighted Avg.    0,804    0,196    0,805      0,804    0,804      0,610    0,910     0,914     
+
+
+=== Confusion Matrix ===
+
+    a       b      <-- classified as
+ 4338.67 1266.09 |       a = fondo
+  921.49 4649.73 |       b = yacimiento
+
+Time taken to test model on test data: 0.24 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances         642.5707          61.1903 %
+Incorrectly Classified Instances       407.5472          38.8097 %
+Kappa statistic                          0.2265
+Mean absolute error                      0.4518
+Root mean squared error                  0.4845
+Relative absolute error                 90.3594 %
+Root relative squared error             96.8917 %
+Total Number of Instances             1050.1179
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,671    0,444    0,587      0,671    0,626      0,229    0,660     0,629     fondo
+                 0,556    0,329    0,643      0,556    0,597      0,229    0,660     0,665     yacimiento
+Weighted Avg.    0,612    0,384    0,616      0,612    0,611      0,229    0,660     0,648     
+
+
+=== Confusion Matrix ===
+
+   a      b      <-- classified as
+ 341.23 167.05 |      a = fondo
+ 240.5  301.34 |      b = yacimiento
+

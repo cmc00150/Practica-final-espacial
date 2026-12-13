@@ -1,0 +1,108 @@
+.importance {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--c-line);
+  padding-top: 0.6rem;
+}
+
+.importance summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--c-ink);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.importance summary::-webkit-details-marker {
+  display: none;
+}
+
+.importance summary::before {
+  content: "▸";
+  color: var(--c-accent);
+  transition: transform var(--transition);
+}
+
+.importance[open] summary::before {
+  transform: rotate(90deg);
+}
+
+.importance__bars {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.importance__bars li {
+  display: grid;
+  grid-template-columns: 9.6rem 1fr 2.2rem;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--fs-sm);
+}
+
+.importance__label {
+  color: var(--c-ink-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.importance__track {
+  height: 8px;
+  background: var(--c-bg);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.importance__fill {
+  display: block;
+  height: 100%;
+  background: var(--c-accent);
+  border-radius: 999px;
+}
+
+.importance__value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--c-ink-soft);
+}
+
+.importance__note {
+  margin: 0.5rem 0 0;
+}
+
+.importance__notes {
+  margin-top: 0.8rem;
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+  color: var(--c-ink);
+}
+
+.importance__notes h3 {
+  margin: 0.9rem 0 0.35rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--c-ink-soft);
+}
+
+.importance__notes p {
+  margin: 0;
+}
+
+.importance__notes ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.importance__notes strong {
+  color: var(--c-ink);
+  font-weight: 600;
+}

@@ -1,0 +1,77 @@
+
+=== Classifier model (full training set) ===
+
+Logistic Regression with ridge parameter of 1.0E-8
+Coefficients...
+                   Class
+Variable           fondo
+========================
+hidro_distance    0.0008
+Intercept        -0.4328
+
+
+Odds Ratios...
+                   Class
+Variable           fondo
+========================
+hidro_distance    1.0008
+
+
+Time taken to build model: 0.31 seconds
+
+Time taken to test model on training data: 0.07 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances        2448.9926          58.3184 %
+Incorrectly Classified Instances      1750.3539          41.6816 %
+Kappa statistic                          0.1644
+Mean absolute error                      0.4824
+Root mean squared error                  0.4911
+Relative absolute error                 96.4956 %
+Root relative squared error             98.2224 %
+Total Number of Instances             4199.3465
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,441    0,277    0,610      0,441    0,512      0,171    0,601     0,605     fondo
+                 0,723    0,559    0,568      0,723    0,636      0,171    0,601     0,561     yacimiento
+Weighted Avg.    0,583    0,419    0,589      0,583    0,575      0,171    0,601     0,583     
+
+
+=== Confusion Matrix ===
+
+    a       b      <-- classified as
+  919.21 1163.05 |       a = fondo
+  587.3  1529.79 |       b = yacimiento
+
+Time taken to test model on test data: 0 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances         246.6335          57.5024 %
+Incorrectly Classified Instances       182.2765          42.4976 %
+Kappa statistic                          0.1727
+Mean absolute error                      0.4857
+Root mean squared error                  0.4927
+Relative absolute error                 97.0698 %
+Root relative squared error             98.4788 %
+Total Number of Instances              428.91  
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0,414    0,235    0,674      0,414    0,513      0,189    0,606     0,640     fondo
+                 0,765    0,586    0,526      0,765    0,623      0,189    0,606     0,508     yacimiento
+Weighted Avg.    0,575    0,396    0,606      0,575    0,564      0,189    0,606     0,579     
+
+
+=== Confusion Matrix ===
+
+   a      b      <-- classified as
+  95.95 135.92 |      a = fondo
+  46.36 150.68 |      b = yacimiento
+

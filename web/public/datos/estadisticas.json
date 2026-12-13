@@ -1,0 +1,349 @@
+{
+ "periodos": [
+  {
+   "id": "todos",
+   "etiqueta": "Todos",
+   "total": 23625,
+   "bic": 431,
+   "porcentaje": 1.82
+  },
+  {
+   "id": "paleolitico",
+   "etiqueta": "Paleolítico",
+   "total": 871,
+   "bic": 24,
+   "porcentaje": 2.76
+  },
+  {
+   "id": "neolitico_calcolitico",
+   "etiqueta": "Neolítico-Calcolítico",
+   "total": 4211,
+   "bic": 174,
+   "porcentaje": 4.13
+  },
+  {
+   "id": "bronce",
+   "etiqueta": "Edad del Bronce",
+   "total": 2393,
+   "bic": 223,
+   "porcentaje": 9.32
+  },
+  {
+   "id": "hierro",
+   "etiqueta": "Edad del Hierro",
+   "total": 1964,
+   "bic": 182,
+   "porcentaje": 9.27
+  },
+  {
+   "id": "romano",
+   "etiqueta": "Romano",
+   "total": 4780,
+   "bic": 73,
+   "porcentaje": 1.53
+  },
+  {
+   "id": "altomedieval",
+   "etiqueta": "Altomedieval",
+   "total": 3596,
+   "bic": 61,
+   "porcentaje": 1.7
+  },
+  {
+   "id": "medieval_cristiano",
+   "etiqueta": "Medieval cristiano",
+   "total": 6150,
+   "bic": 56,
+   "porcentaje": 0.91
+  },
+  {
+   "id": "moderno",
+   "etiqueta": "Moderno",
+   "total": 5342,
+   "bic": 38,
+   "porcentaje": 0.71
+  }
+ ],
+ "epocas": {
+  "epipaleolitico": {
+   "total": 31,
+   "bic": 4,
+   "porcentaje": 12.9
+  },
+  "paleolitico_inferior": {
+   "total": 629,
+   "bic": 6,
+   "porcentaje": 0.95
+  },
+  "paleolitico_medio": {
+   "total": 351,
+   "bic": 4,
+   "porcentaje": 1.14
+  },
+  "paleolitico_superior": {
+   "total": 100,
+   "bic": 15,
+   "porcentaje": 15.0
+  },
+  "epipaleolitico,paleolitico_inferior": {
+   "total": 656,
+   "bic": 10,
+   "porcentaje": 1.52
+  },
+  "epipaleolitico,paleolitico_medio": {
+   "total": 379,
+   "bic": 7,
+   "porcentaje": 1.85
+  },
+  "epipaleolitico,paleolitico_superior": {
+   "total": 119,
+   "bic": 16,
+   "porcentaje": 13.45
+  },
+  "paleolitico_inferior,paleolitico_medio": {
+   "total": 793,
+   "bic": 10,
+   "porcentaje": 1.26
+  },
+  "paleolitico_inferior,paleolitico_superior": {
+   "total": 715,
+   "bic": 21,
+   "porcentaje": 2.94
+  },
+  "paleolitico_medio,paleolitico_superior": {
+   "total": 415,
+   "bic": 17,
+   "porcentaje": 4.1
+  },
+  "epipaleolitico,paleolitico_inferior,paleolitico_medio": {
+   "total": 818,
+   "bic": 13,
+   "porcentaje": 1.59
+  },
+  "epipaleolitico,paleolitico_inferior,paleolitico_superior": {
+   "total": 731,
+   "bic": 22,
+   "porcentaje": 3.01
+  },
+  "epipaleolitico,paleolitico_medio,paleolitico_superior": {
+   "total": 433,
+   "bic": 18,
+   "porcentaje": 4.16
+  },
+  "paleolitico_inferior,paleolitico_medio,paleolitico_superior": {
+   "total": 856,
+   "bic": 23,
+   "porcentaje": 2.69
+  },
+  "epipaleolitico,paleolitico_inferior,paleolitico_medio,paleolitico_superior": {
+   "total": 871,
+   "bic": 24,
+   "porcentaje": 2.76
+  },
+  "calcolitico": {
+   "total": 3695,
+   "bic": 159,
+   "porcentaje": 4.3
+  },
+  "campaniforme": {
+   "total": 503,
+   "bic": 18,
+   "porcentaje": 3.58
+  },
+  "neolitico": {
+   "total": 905,
+   "bic": 141,
+   "porcentaje": 15.58
+  },
+  "calcolitico,campaniforme": {
+   "total": 4012,
+   "bic": 167,
+   "porcentaje": 4.16
+  },
+  "calcolitico,neolitico": {
+   "total": 3925,
+   "bic": 171,
+   "porcentaje": 4.36
+  },
+  "campaniforme,neolitico": {
+   "total": 1299,
+   "bic": 149,
+   "porcentaje": 11.47
+  },
+  "calcolitico,campaniforme,neolitico": {
+   "total": 4211,
+   "bic": 174,
+   "porcentaje": 4.13
+  },
+  "bronce_antiguo": {
+   "total": 1299,
+   "bic": 152,
+   "porcentaje": 11.7
+  },
+  "bronce_final": {
+   "total": 883,
+   "bic": 94,
+   "porcentaje": 10.65
+  },
+  "bronce_medio": {
+   "total": 912,
+   "bic": 34,
+   "porcentaje": 3.73
+  },
+  "bronce_antiguo,bronce_final": {
+   "total": 1970,
+   "bic": 217,
+   "porcentaje": 11.02
+  },
+  "bronce_antiguo,bronce_medio": {
+   "total": 1862,
+   "bic": 159,
+   "porcentaje": 8.54
+  },
+  "bronce_final,bronce_medio": {
+   "total": 1473,
+   "bic": 103,
+   "porcentaje": 6.99
+  },
+  "bronce_antiguo,bronce_final,bronce_medio": {
+   "total": 2393,
+   "bic": 223,
+   "porcentaje": 9.32
+  },
+  "hierro_i": {
+   "total": 1348,
+   "bic": 165,
+   "porcentaje": 12.24
+  },
+  "hierro_ii": {
+   "total": 1147,
+   "bic": 111,
+   "porcentaje": 9.68
+  },
+  "hierro_i,hierro_ii": {
+   "total": 1964,
+   "bic": 182,
+   "porcentaje": 9.27
+  },
+  "romano_altoimperial": {
+   "total": 3464,
+   "bic": 55,
+   "porcentaje": 1.59
+  },
+  "romano_republicano": {
+   "total": 105,
+   "bic": 3,
+   "porcentaje": 2.86
+  },
+  "tardorromano": {
+   "total": 3188,
+   "bic": 61,
+   "porcentaje": 1.91
+  },
+  "romano_altoimperial,romano_republicano": {
+   "total": 3502,
+   "bic": 55,
+   "porcentaje": 1.57
+  },
+  "romano_altoimperial,tardorromano": {
+   "total": 4747,
+   "bic": 73,
+   "porcentaje": 1.54
+  },
+  "romano_republicano,tardorromano": {
+   "total": 3250,
+   "bic": 63,
+   "porcentaje": 1.94
+  },
+  "romano_altoimperial,romano_republicano,tardorromano": {
+   "total": 4780,
+   "bic": 73,
+   "porcentaje": 1.53
+  },
+  "altomedieval": {
+   "total": 2957,
+   "bic": 46,
+   "porcentaje": 1.56
+  },
+  "islamico": {
+   "total": 95,
+   "bic": 2,
+   "porcentaje": 2.11
+  },
+  "visigodo": {
+   "total": 893,
+   "bic": 29,
+   "porcentaje": 3.25
+  },
+  "altomedieval,islamico": {
+   "total": 3009,
+   "bic": 47,
+   "porcentaje": 1.56
+  },
+  "altomedieval,visigodo": {
+   "total": 3549,
+   "bic": 61,
+   "porcentaje": 1.72
+  },
+  "islamico,visigodo": {
+   "total": 966,
+   "bic": 29,
+   "porcentaje": 3.0
+  },
+  "altomedieval,islamico,visigodo": {
+   "total": 3596,
+   "bic": 61,
+   "porcentaje": 1.7
+  },
+  "bajomedieval_cristiano": {
+   "total": 4972,
+   "bic": 48,
+   "porcentaje": 0.97
+  },
+  "plenomedieval_cristiano": {
+   "total": 3677,
+   "bic": 31,
+   "porcentaje": 0.84
+  },
+  "bajomedieval_cristiano,plenomedieval_cristiano": {
+   "total": 6150,
+   "bic": 56,
+   "porcentaje": 0.91
+  },
+  "contemporaneo": {
+   "total": 2091,
+   "bic": 9,
+   "porcentaje": 0.43
+  },
+  "contemporaneo_guerra_civil": {
+   "total": 14,
+   "bic": 1,
+   "porcentaje": 7.14
+  },
+  "moderno": {
+   "total": 4833,
+   "bic": 37,
+   "porcentaje": 0.77
+  },
+  "contemporaneo,contemporaneo_guerra_civil": {
+   "total": 2103,
+   "bic": 10,
+   "porcentaje": 0.48
+  },
+  "contemporaneo,moderno": {
+   "total": 5331,
+   "bic": 37,
+   "porcentaje": 0.69
+  },
+  "contemporaneo_guerra_civil,moderno": {
+   "total": 4846,
+   "bic": 38,
+   "porcentaje": 0.78
+  },
+  "contemporaneo,contemporaneo_guerra_civil,moderno": {
+   "total": 5342,
+   "bic": 38,
+   "porcentaje": 0.71
+  }
+ }
+}

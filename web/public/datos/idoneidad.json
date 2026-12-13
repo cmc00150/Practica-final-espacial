@@ -1,0 +1,246 @@
+{
+ "rango": [
+  0,
+  1
+ ],
+ "rampa": [
+  [
+   0.0,
+   "#000004"
+  ],
+  [
+   0.1,
+   "#150e37"
+  ],
+  [
+   0.2,
+   "#3b0f6f"
+  ],
+  [
+   0.3,
+   "#641a80"
+  ],
+  [
+   0.4,
+   "#8c2981"
+  ],
+  [
+   0.5,
+   "#b6377a"
+  ],
+  [
+   0.6,
+   "#dd4a69"
+  ],
+  [
+   0.7,
+   "#f66f5c"
+  ],
+  [
+   0.8,
+   "#fe9f6d"
+  ],
+  [
+   0.9,
+   "#fece91"
+  ],
+  [
+   1.0,
+   "#fcfdbf"
+  ]
+ ],
+ "periodos": {
+  "paleolitico": {
+   "etiqueta": "Paleolítico",
+   "imagen": "datos/paleolitico.png",
+   "imagen_sin_conocidos": "datos/paleolitico_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 3933
+  },
+  "neolitico_calcolitico": {
+   "etiqueta": "Neolítico-Calcolítico",
+   "imagen": "datos/neolitico_calcolitico.png",
+   "imagen_sin_conocidos": "datos/neolitico_calcolitico_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 12654
+  },
+  "bronce": {
+   "etiqueta": "Edad del Bronce",
+   "imagen": "datos/bronce.png",
+   "imagen_sin_conocidos": "datos/bronce_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 8872
+  },
+  "hierro": {
+   "etiqueta": "Edad del Hierro",
+   "imagen": "datos/hierro.png",
+   "imagen_sin_conocidos": "datos/hierro_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 10032
+  },
+  "romano": {
+   "etiqueta": "Romano",
+   "imagen": "datos/romano.png",
+   "imagen_sin_conocidos": "datos/romano_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 32208
+  },
+  "altomedieval": {
+   "etiqueta": "Altomedieval",
+   "imagen": "datos/altomedieval.png",
+   "imagen_sin_conocidos": "datos/altomedieval_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 15396
+  },
+  "medieval_cristiano": {
+   "etiqueta": "Medieval cristiano",
+   "imagen": "datos/medieval_cristiano.png",
+   "imagen_sin_conocidos": "datos/medieval_cristiano_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 21454
+  },
+  "moderno": {
+   "etiqueta": "Moderno",
+   "imagen": "datos/moderno.png",
+   "imagen_sin_conocidos": "datos/moderno_sin_conocidos.png",
+   "esquinas": [
+    [
+     -7.121948,
+     43.256021
+    ],
+    [
+     -1.743655,
+     43.256021
+    ],
+    [
+     -1.743655,
+     40.035609
+    ],
+    [
+     -7.121948,
+     40.035609
+    ]
+   ],
+   "celdas_ocultadas": 16952
+  }
+ }
+}

@@ -1,0 +1,28 @@
+.map-view,
+.map-view__canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.maplibregl-ctrl-group {
+  background: var(--overlay-bg) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top-color: var(--c-line) !important;
+}
+
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(0.9) sepia(0.3);
+}
+
+.maplibregl-ctrl-scale {
+  background: var(--overlay-bg);
+  color: var(--c-ink);
+  border-color: var(--c-ink-soft);
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
